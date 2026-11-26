@@ -157,3 +157,31 @@ tenthpractFunction = () => {
 }
 alert("You are now eligible!");
 }
+
+
+
+const functions = [
+    ["Click me for myFunction_2", myFunction_2],
+    ["Click me for pracFunction", pracFunction],
+    ["Click me for secpractFunction", secpractFunction],
+    ["Click me for thirdpractFunction", thirdpractFunction],
+    ["Click me for fourthpractFunction", fourthpractFunction],
+    ["Click me for fifthpractFunction", fifthpractFunction],
+    ["Click me for sixthpractFunction", sixthpractFunction],
+    ["Click me for seventhpractFunction", seventhpractFunction],
+    ["Click me for eighthpractFunction", eighthpractFunction],
+    ["Click me for check age", checkAge],
+    ["Click me for ninthpractFunction", ninthpractFunction],
+    ["Click me for TenthpractFunction", tenthpractFunction]
+];
+
+const container = document.getElementById("buttonContainer");
+
+functions.forEach(function(item) {
+    const btn = document.createElement("button");
+
+    btn.innerText = item[0];
+    btn.addEventListener("click", item[1]);
+
+    container.appendChild(btn);
+});
